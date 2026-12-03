@@ -94,7 +94,7 @@ Review the discount policy. Capping discounts at 20% could recover much of the $
 | `01_ten_business_questions.sql` | Part 1: the ten business questions |
 | `02_discount_analysis.sql` | Part 2: the queries behind the key findings |
 | `Query_Learning_Notes.md` | My attempts and corrections while writing the Part 1 queries |
-| `Superstore_Dashboard.xlsx` | Excel workbook with the PivotTables and charts |
+| `Superstore_Dashboard.xlsx` | Excel workbook with the PivotTables and charts. If Excel asks to update links, choose Don't Update. |
 | `Superstore_Data.xlsx` | Cleaned data with the helper columns (Excel Table) |
 | `Superstore_Query_Results.xlsx` | The output of every query, one sheet per query |
 | `Superstore_Project_Report.pdf` | Short written report |
